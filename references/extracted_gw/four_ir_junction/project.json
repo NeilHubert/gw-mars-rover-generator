@@ -1,0 +1,6884 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {
+        "ai_var_S1": [
+          "S1",
+          0
+        ],
+        "ai_var_S2": [
+          "S2",
+          0
+        ],
+        "ai_var_S3": [
+          "S3",
+          0
+        ],
+        "ai_var_S4": [
+          "S4",
+          0
+        ],
+        "ai_var_state": [
+          "state",
+          0
+        ],
+        "ai_var_turnMode": [
+          "turnMode",
+          0
+        ],
+        "ai_var_turnStage": [
+          "turnStage",
+          0
+        ],
+        "ai_var_turnClearCount": [
+          "turnClearCount",
+          0
+        ],
+        "ai_var_junctionLock": [
+          "junctionLock",
+          0
+        ],
+        "ai_var_junctionClearCount": [
+          "junctionClearCount",
+          0
+        ],
+        "ai_var_leftHitCount": [
+          "leftHitCount",
+          0
+        ],
+        "ai_var_rightHitCount": [
+          "rightHitCount",
+          0
+        ]
+      },
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {},
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "5dd9ccd349694c38ac6abf8122cdf347",
+          "name": "背景1",
+          "md5ext": "5dd9ccd349694c38ac6abf8122cdf347.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [
+        {
+          "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+          "name": "啵",
+          "dataFormat": "wav",
+          "format": "",
+          "rate": 48000,
+          "sampleCount": 1123,
+          "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+        }
+      ],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    },
+    {
+      "isStage": false,
+      "name": "角色1",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "ai_IoTb-setMotorSpeed_0001": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0004",
+          "parent": "ai_procedures-definition_0074",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0002"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0003"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0002": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0001",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[12,21]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0003": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0001",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0004": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0007",
+          "parent": "ai_IoTb-setMotorSpeed_0001",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0005"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0006"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0005": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0004",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[19,18]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0006": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0004",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0007": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0010",
+          "parent": "ai_IoTb-setMotorSpeed_0004",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0008"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0009"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0008": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0007",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[2,4]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0009": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0007",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0010": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0007",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0011"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0012"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0011": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0010",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[16,17]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0012": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0010",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0013": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0016",
+          "parent": "ai_procedures-definition_0076",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0014"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0015"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0014": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0013",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[12,21]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0015": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0013",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0016": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0019",
+          "parent": "ai_IoTb-setMotorSpeed_0013",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0017"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0018"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0017": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0016",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[19,18]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0018": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0016",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0019": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0022",
+          "parent": "ai_IoTb-setMotorSpeed_0016",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0020"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0021"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0020": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0019",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[2,4]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0021": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0019",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0022": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0019",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0023"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0024"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0023": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0022",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[16,17]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0024": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0022",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0025": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0028",
+          "parent": "ai_procedures-definition_0078",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0026"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0027"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "300"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0026": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0025",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[12,21]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0027": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0025",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0028": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0031",
+          "parent": "ai_IoTb-setMotorSpeed_0025",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0029"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0030"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "300"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0029": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0028",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[19,18]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0030": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0028",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0031": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0034",
+          "parent": "ai_IoTb-setMotorSpeed_0028",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0032"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0033"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0032": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0031",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[2,4]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0033": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0031",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0034": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0031",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0035"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0036"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0035": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0034",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[16,17]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0036": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0034",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0037": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0040",
+          "parent": "ai_procedures-definition_0080",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0038"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0039"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0038": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0037",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[12,21]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0039": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0037",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0040": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0043",
+          "parent": "ai_IoTb-setMotorSpeed_0037",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0041"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0042"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "520"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0041": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0040",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[19,18]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0042": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0040",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0043": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0046",
+          "parent": "ai_IoTb-setMotorSpeed_0040",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0044"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0045"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "300"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0044": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0043",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[2,4]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0045": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0043",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0046": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0043",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0047"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0048"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "300"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0047": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0046",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[16,17]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0048": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0046",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0049": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0052",
+          "parent": "ai_procedures-definition_0082",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0050"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0051"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0050": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0049",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[12,21]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0051": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0049",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0052": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0055",
+          "parent": "ai_IoTb-setMotorSpeed_0049",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0053"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0054"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0053": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0052",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[19,18]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0054": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0052",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0055": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0058",
+          "parent": "ai_IoTb-setMotorSpeed_0052",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0056"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0057"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0056": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0055",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[2,4]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0057": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0055",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0058": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0055",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0059"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0060"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0059": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0058",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[16,17]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0060": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0058",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0061": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0064",
+          "parent": "ai_procedures-definition_0084",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0062"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0063"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0062": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0061",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[12,21]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0063": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0061",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0064": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0067",
+          "parent": "ai_IoTb-setMotorSpeed_0061",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0065"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0066"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0065": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0064",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[19,18]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0066": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0064",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "0",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0067": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": "ai_IoTb-setMotorSpeed_0070",
+          "parent": "ai_IoTb-setMotorSpeed_0064",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0068"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0069"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0068": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0067",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[2,4]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0069": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0067",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-setMotorSpeed_0070": {
+          "opcode": "IoTb_setMotorSpeed",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0067",
+          "inputs": {
+            "MOTOR": [
+              1,
+              "ai_IoTb-menu-MOTOR-MENU_0071"
+            ],
+            "DIRECTION": [
+              1,
+              "ai_IoTb-menu-DIRECTION-MENU_0072"
+            ],
+            "SPEED": [
+              1,
+              [
+                4,
+                "560"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-MOTOR-MENU_0071": {
+          "opcode": "IoTb_menu_MOTOR_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0070",
+          "inputs": {},
+          "fields": {
+            "MOTOR_MENU": [
+              "[16,17]",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-DIRECTION-MENU_0072": {
+          "opcode": "IoTb_menu_DIRECTION_MENU",
+          "next": null,
+          "parent": "ai_IoTb-setMotorSpeed_0070",
+          "inputs": {},
+          "fields": {
+            "DIRECTION_MENU": [
+              "1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_procedures-prototype_0073": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "ai_procedures-definition_0074",
+          "inputs": {},
+          "fields": {},
+          "shadow": true,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "停止",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_procedures-definition_0074": {
+          "opcode": "procedures_definition",
+          "next": "ai_IoTb-setMotorSpeed_0001",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              1,
+              "ai_procedures-prototype_0073"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": -760,
+          "y": 920
+        },
+        "ai_procedures-prototype_0075": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "ai_procedures-definition_0076",
+          "inputs": {},
+          "fields": {},
+          "shadow": true,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "直行",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_procedures-definition_0076": {
+          "opcode": "procedures_definition",
+          "next": "ai_IoTb-setMotorSpeed_0013",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              1,
+              "ai_procedures-prototype_0075"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": -300,
+          "y": 920
+        },
+        "ai_procedures-prototype_0077": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "ai_procedures-definition_0078",
+          "inputs": {},
+          "fields": {},
+          "shadow": true,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "左侧减速纠偏",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_procedures-definition_0078": {
+          "opcode": "procedures_definition",
+          "next": "ai_IoTb-setMotorSpeed_0025",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              1,
+              "ai_procedures-prototype_0077"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 180,
+          "y": 920
+        },
+        "ai_procedures-prototype_0079": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "ai_procedures-definition_0080",
+          "inputs": {},
+          "fields": {},
+          "shadow": true,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "右侧减速纠偏",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_procedures-definition_0080": {
+          "opcode": "procedures_definition",
+          "next": "ai_IoTb-setMotorSpeed_0037",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              1,
+              "ai_procedures-prototype_0079"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 760,
+          "y": 920
+        },
+        "ai_procedures-prototype_0081": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "ai_procedures-definition_0082",
+          "inputs": {},
+          "fields": {},
+          "shadow": true,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "左原地旋转",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_procedures-definition_0082": {
+          "opcode": "procedures_definition",
+          "next": "ai_IoTb-setMotorSpeed_0049",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              1,
+              "ai_procedures-prototype_0081"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": -300,
+          "y": 1540
+        },
+        "ai_procedures-prototype_0083": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "ai_procedures-definition_0084",
+          "inputs": {},
+          "fields": {},
+          "shadow": true,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "右原地旋转",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_procedures-definition_0084": {
+          "opcode": "procedures_definition",
+          "next": "ai_IoTb-setMotorSpeed_0061",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              1,
+              "ai_procedures-prototype_0083"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 400,
+          "y": 1540
+        },
+        "ai_data-setvariableto_0085": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0086",
+          "parent": null,
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S1",
+              "ai_var_S1"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 80,
+          "y": -260
+        },
+        "ai_data-setvariableto_0086": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0087",
+          "parent": "ai_data-setvariableto_0085",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S2",
+              "ai_var_S2"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0087": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0088",
+          "parent": "ai_data-setvariableto_0086",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S3",
+              "ai_var_S3"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0088": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0089",
+          "parent": "ai_data-setvariableto_0087",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S4",
+              "ai_var_S4"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0089": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0090",
+          "parent": "ai_data-setvariableto_0088",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0090": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0091",
+          "parent": "ai_data-setvariableto_0089",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnMode",
+              "ai_var_turnMode"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0091": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0092",
+          "parent": "ai_data-setvariableto_0090",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0092": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0093",
+          "parent": "ai_data-setvariableto_0091",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0093": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0094",
+          "parent": "ai_data-setvariableto_0092",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionLock",
+              "ai_var_junctionLock"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0094": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0095",
+          "parent": "ai_data-setvariableto_0093",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0095": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0096",
+          "parent": "ai_data-setvariableto_0094",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0096": {
+          "opcode": "data_setvariableto",
+          "next": "ai_control-forever_0317",
+          "parent": "ai_data-setvariableto_0095",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0097": {
+          "opcode": "IoTb_menu_ANALOG_INPUT_PIN_MENU",
+          "next": null,
+          "parent": "ai_IoTb-loadAnalogOutput_0098",
+          "inputs": {},
+          "fields": {
+            "ANALOG_INPUT_PIN_MENU": [
+              "34",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-loadAnalogOutput_0098": {
+          "opcode": "IoTb_loadAnalogOutput",
+          "next": null,
+          "parent": "ai_operator-gt_0099",
+          "inputs": {
+            "ANALOG_INPUT_PIN": [
+              1,
+              "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0097"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0099": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_data-setvariableto_0100",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "ai_IoTb-loadAnalogOutput_0098",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2000"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0100": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0104",
+          "parent": "ai_control-forever_0317",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-gt_0099",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S1",
+              "ai_var_S1"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0101": {
+          "opcode": "IoTb_menu_ANALOG_INPUT_PIN_MENU",
+          "next": null,
+          "parent": "ai_IoTb-loadAnalogOutput_0102",
+          "inputs": {},
+          "fields": {
+            "ANALOG_INPUT_PIN_MENU": [
+              "35",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-loadAnalogOutput_0102": {
+          "opcode": "IoTb_loadAnalogOutput",
+          "next": null,
+          "parent": "ai_operator-gt_0103",
+          "inputs": {
+            "ANALOG_INPUT_PIN": [
+              1,
+              "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0101"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0103": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_data-setvariableto_0104",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "ai_IoTb-loadAnalogOutput_0102",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2000"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0104": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0108",
+          "parent": "ai_data-setvariableto_0100",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-gt_0103",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S2",
+              "ai_var_S2"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0105": {
+          "opcode": "IoTb_menu_ANALOG_INPUT_PIN_MENU",
+          "next": null,
+          "parent": "ai_IoTb-loadAnalogOutput_0106",
+          "inputs": {},
+          "fields": {
+            "ANALOG_INPUT_PIN_MENU": [
+              "32",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-loadAnalogOutput_0106": {
+          "opcode": "IoTb_loadAnalogOutput",
+          "next": null,
+          "parent": "ai_operator-gt_0107",
+          "inputs": {
+            "ANALOG_INPUT_PIN": [
+              1,
+              "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0105"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0107": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_data-setvariableto_0108",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "ai_IoTb-loadAnalogOutput_0106",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2000"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0108": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0112",
+          "parent": "ai_data-setvariableto_0104",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-gt_0107",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S3",
+              "ai_var_S3"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0109": {
+          "opcode": "IoTb_menu_ANALOG_INPUT_PIN_MENU",
+          "next": null,
+          "parent": "ai_IoTb-loadAnalogOutput_0110",
+          "inputs": {},
+          "fields": {
+            "ANALOG_INPUT_PIN_MENU": [
+              "33",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "ai_IoTb-loadAnalogOutput_0110": {
+          "opcode": "IoTb_loadAnalogOutput",
+          "next": null,
+          "parent": "ai_operator-gt_0111",
+          "inputs": {
+            "ANALOG_INPUT_PIN": [
+              1,
+              "ai_IoTb-menu-ANALOG-INPUT-PIN-MENU_0109"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0111": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_data-setvariableto_0112",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "ai_IoTb-loadAnalogOutput_0110",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2000"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0112": {
+          "opcode": "data_setvariableto",
+          "next": "ai_control-if_0224",
+          "parent": "ai_data-setvariableto_0108",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-gt_0111",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "S4",
+              "ai_var_S4"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0113": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0117",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "junctionLock",
+                "ai_var_junctionLock"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0114": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0116",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S1",
+                "ai_var_S1"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0115": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0116",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S4",
+                "ai_var_S4"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0116": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_operator-and_0117",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0114"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0115"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0117": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0120",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0113"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-and_0116"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-add_0118": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": "ai_data-setvariableto_0119",
+          "inputs": {
+            "NUM1": [
+              3,
+              [
+                12,
+                "junctionClearCount",
+                "ai_var_junctionClearCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0119": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0120",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-add_0118",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0120": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0127",
+          "parent": "ai_control-if_0224",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0117"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0119"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0121": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0125",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "junctionLock",
+                "ai_var_junctionLock"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0122": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-or_0124",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S1",
+                "ai_var_S1"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0123": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-or_0124",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S4",
+                "ai_var_S4"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-or_0124": {
+          "opcode": "operator_or",
+          "next": null,
+          "parent": "ai_operator-and_0125",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0122"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0123"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0125": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0127",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0121"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-or_0124"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0126": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0127",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0127": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0133",
+          "parent": "ai_control-if_0120",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0125"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0126"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0128": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0130",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "junctionLock",
+                "ai_var_junctionLock"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0129": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_operator-and_0130",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "junctionClearCount",
+                "ai_var_junctionClearCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "7"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0130": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0133",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0128"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-gt_0129"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0131": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0132",
+          "parent": "ai_control-if_0133",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionLock",
+              "ai_var_junctionLock"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0132": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_data-setvariableto_0131",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0133": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0137",
+          "parent": "ai_control-if_0127",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0130"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0131"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0134": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0137",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "junctionLock",
+                "ai_var_junctionLock"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0135": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0136",
+          "parent": "ai_control-if_0137",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0136": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_data-setvariableto_0135",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0137": {
+          "opcode": "control_if",
+          "next": "ai_data-setvariableto_0158",
+          "parent": "ai_control-if_0133",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0134"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0135"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0138": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0141",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S1",
+                "ai_var_S1"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-add_0139": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": "ai_data-setvariableto_0140",
+          "inputs": {
+            "NUM1": [
+              3,
+              [
+                12,
+                "leftHitCount",
+                "ai_var_leftHitCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0140": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0141",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-add_0139",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0141": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0144",
+          "parent": "ai_control-if_0184",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0138"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0140"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0142": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0144",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S1",
+                "ai_var_S1"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0143": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0144",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0144": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0148",
+          "parent": "ai_control-if_0141",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0142"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0143"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0145": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0148",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S4",
+                "ai_var_S4"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-add_0146": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": "ai_data-setvariableto_0147",
+          "inputs": {
+            "NUM1": [
+              3,
+              [
+                12,
+                "rightHitCount",
+                "ai_var_rightHitCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0147": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0148",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-add_0146",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0148": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0151",
+          "parent": "ai_control-if_0144",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0145"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0147"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0149": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0151",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S4",
+                "ai_var_S4"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0150": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0151",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0151": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0154",
+          "parent": "ai_control-if_0148",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0149"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0150"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0152": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_control-if_0154",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "leftHitCount",
+                "ai_var_leftHitCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0153": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0154",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "4"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0154": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0157",
+          "parent": "ai_control-if_0151",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-gt_0152"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0153"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0155": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_control-if_0157",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "rightHitCount",
+                "ai_var_rightHitCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0156": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0157",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "5"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0157": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "ai_control-if_0154",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-gt_0155"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0156"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0158": {
+          "opcode": "data_setvariableto",
+          "next": "ai_control-if_0163",
+          "parent": "ai_control-if_0137",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0159": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0161",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0160": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0161",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0161": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0163",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0159"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0160"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0162": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0163",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0163": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0168",
+          "parent": "ai_data-setvariableto_0158",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0161"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0162"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0164": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0166",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0165": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0166",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0166": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0168",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0164"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0165"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0167": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0168",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0168": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0173",
+          "parent": "ai_control-if_0163",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0166"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0167"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0169": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0171",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0170": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0171",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0171": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0173",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0169"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0170"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0172": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0173",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "3"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0173": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0182",
+          "parent": "ai_control-if_0168",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0171"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0172"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0174": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0178",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S1",
+                "ai_var_S1"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0175": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0178",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0176": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0179",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0177": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0179",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S4",
+                "ai_var_S4"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0178": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_operator-and_0180",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0174"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0175"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0179": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_operator-and_0180",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0176"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0177"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0180": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0182",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-and_0178"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-and_0179"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0181": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0182",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0182": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0184",
+          "parent": "ai_control-if_0173",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0180"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0181"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0183": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0184",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "junctionLock",
+                "ai_var_junctionLock"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0184": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0187",
+          "parent": "ai_control-if_0182",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0183"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_control-if_0141"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0185": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "ai_control-if_0187",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "停止",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_operator-equals_0186": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0187",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "state",
+                "ai_var_state"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0187": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0190",
+          "parent": "ai_control-if_0184",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0186"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_procedures-call_0185"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0188": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "ai_control-if_0190",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "直行",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_operator-equals_0189": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0190",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "state",
+                "ai_var_state"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0190": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0193",
+          "parent": "ai_control-if_0187",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0189"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_procedures-call_0188"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0191": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "ai_control-if_0193",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "左侧减速纠偏",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_operator-equals_0192": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0193",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "state",
+                "ai_var_state"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0193": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0196",
+          "parent": "ai_control-if_0190",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0192"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_procedures-call_0191"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0194": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "ai_control-if_0196",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "右侧减速纠偏",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_operator-equals_0195": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0196",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "state",
+                "ai_var_state"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0196": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0209",
+          "parent": "ai_control-if_0193",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0195"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_procedures-call_0194"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0197": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0198",
+          "parent": "ai_control-if_0209",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnMode",
+              "ai_var_turnMode"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0198": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0199",
+          "parent": "ai_data-setvariableto_0197",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0199": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0200",
+          "parent": "ai_data-setvariableto_0198",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0200": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0201",
+          "parent": "ai_data-setvariableto_0199",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionLock",
+              "ai_var_junctionLock"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0201": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0202",
+          "parent": "ai_data-setvariableto_0200",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0202": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0203",
+          "parent": "ai_data-setvariableto_0201",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0203": {
+          "opcode": "data_setvariableto",
+          "next": "ai_procedures-call_0204",
+          "parent": "ai_data-setvariableto_0202",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0204": {
+          "opcode": "procedures_call",
+          "next": "ai_control-wait_0205",
+          "parent": "ai_data-setvariableto_0203",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "直行",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-wait_0205": {
+          "opcode": "control_wait",
+          "next": "ai_procedures-call_0206",
+          "parent": "ai_procedures-call_0204",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.4"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0206": {
+          "opcode": "procedures_call",
+          "next": "ai_control-wait_0207",
+          "parent": "ai_control-wait_0205",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "左原地旋转",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-wait_0207": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "ai_procedures-call_0206",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0208": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0209",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "state",
+                "ai_var_state"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "4"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0209": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0222",
+          "parent": "ai_control-if_0196",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0208"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0197"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0210": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0211",
+          "parent": "ai_control-if_0222",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnMode",
+              "ai_var_turnMode"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0211": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0212",
+          "parent": "ai_data-setvariableto_0210",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0212": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0213",
+          "parent": "ai_data-setvariableto_0211",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0213": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0214",
+          "parent": "ai_data-setvariableto_0212",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionLock",
+              "ai_var_junctionLock"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0214": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0215",
+          "parent": "ai_data-setvariableto_0213",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0215": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0216",
+          "parent": "ai_data-setvariableto_0214",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0216": {
+          "opcode": "data_setvariableto",
+          "next": "ai_procedures-call_0217",
+          "parent": "ai_data-setvariableto_0215",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0217": {
+          "opcode": "procedures_call",
+          "next": "ai_control-wait_0218",
+          "parent": "ai_data-setvariableto_0216",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "直行",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-wait_0218": {
+          "opcode": "control_wait",
+          "next": "ai_procedures-call_0219",
+          "parent": "ai_procedures-call_0217",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.4"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0219": {
+          "opcode": "procedures_call",
+          "next": "ai_control-wait_0220",
+          "parent": "ai_control-wait_0218",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "右原地旋转",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-wait_0220": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "ai_procedures-call_0219",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0221": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0222",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "state",
+                "ai_var_state"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0222": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "ai_control-if_0209",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0221"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0210"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0223": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0224",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnMode",
+                "ai_var_turnMode"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0224": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0270",
+          "parent": "ai_data-setvariableto_0112",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0223"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_control-if_0120"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0225": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0229",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0226": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0228",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0227": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0228",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0228": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_operator-and_0229",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0226"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0227"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0229": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0232",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0225"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-and_0228"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-add_0230": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": "ai_data-setvariableto_0231",
+          "inputs": {
+            "NUM1": [
+              3,
+              [
+                12,
+                "turnClearCount",
+                "ai_var_turnClearCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0231": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0232",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-add_0230",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0232": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0239",
+          "parent": "ai_control-if_0270",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0229"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0231"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0233": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0237",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0234": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-or_0236",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0235": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-or_0236",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-or_0236": {
+          "opcode": "operator_or",
+          "next": null,
+          "parent": "ai_operator-and_0237",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0234"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0235"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0237": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0239",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0233"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-or_0236"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0238": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0239",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0239": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0265",
+          "parent": "ai_control-if_0232",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0237"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0238"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0240": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0242",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0241": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_operator-and_0242",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnClearCount",
+                "ai_var_turnClearCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "14"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0242": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0244",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0240"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-gt_0241"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0243": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0244",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0244": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0268",
+          "parent": "ai_control-if_0251",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0242"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0243"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0245": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0249",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0246": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0248",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0247": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0248",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0248": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_operator-and_0249",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0246"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0247"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0249": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0251",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0245"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-and_0248"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0250": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0251",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0251": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0244",
+          "parent": "ai_control-if_0265",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0249"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0250"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0252": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0254",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0253": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0254",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0254": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0265",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0252"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0253"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0255": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0256",
+          "parent": "ai_control-if_0265",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnMode",
+              "ai_var_turnMode"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0256": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0257",
+          "parent": "ai_data-setvariableto_0255",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0257": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0258",
+          "parent": "ai_data-setvariableto_0256",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0258": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0259",
+          "parent": "ai_data-setvariableto_0257",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionLock",
+              "ai_var_junctionLock"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0259": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0260",
+          "parent": "ai_data-setvariableto_0258",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0260": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0261",
+          "parent": "ai_data-setvariableto_0259",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0261": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0262",
+          "parent": "ai_data-setvariableto_0260",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0262": {
+          "opcode": "data_setvariableto",
+          "next": "ai_procedures-call_0263",
+          "parent": "ai_data-setvariableto_0261",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0263": {
+          "opcode": "procedures_call",
+          "next": "ai_control-wait_0264",
+          "parent": "ai_data-setvariableto_0262",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "直行",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-wait_0264": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "ai_procedures-call_0263",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.15"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0265": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0251",
+          "parent": "ai_control-if_0239",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0254"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0255"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0266": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0268",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnMode",
+                "ai_var_turnMode"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0267": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "ai_control-if_0268",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "左原地旋转",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-if_0268": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "ai_control-if_0244",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0266"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_procedures-call_0267"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0269": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0270",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnMode",
+                "ai_var_turnMode"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0270": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0316",
+          "parent": "ai_control-if_0224",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0269"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_control-if_0232"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0271": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0275",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0272": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0274",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0273": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0274",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0274": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_operator-and_0275",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0272"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0273"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0275": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0278",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0271"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-and_0274"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-add_0276": {
+          "opcode": "operator_add",
+          "next": null,
+          "parent": "ai_data-setvariableto_0277",
+          "inputs": {
+            "NUM1": [
+              3,
+              [
+                12,
+                "turnClearCount",
+                "ai_var_turnClearCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0277": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0278",
+          "inputs": {
+            "VALUE": [
+              3,
+              "ai_operator-add_0276",
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0278": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0285",
+          "parent": "ai_control-if_0316",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0275"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0277"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0279": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0283",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0280": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-or_0282",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0281": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-or_0282",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-or_0282": {
+          "opcode": "operator_or",
+          "next": null,
+          "parent": "ai_operator-and_0283",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0280"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0281"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0283": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0285",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0279"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-or_0282"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0284": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0285",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0285": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0311",
+          "parent": "ai_control-if_0278",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0283"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0284"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0286": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0288",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-gt_0287": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "ai_operator-and_0288",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnClearCount",
+                "ai_var_turnClearCount"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "14"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0288": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0290",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0286"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-gt_0287"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0289": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0290",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0290": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0314",
+          "parent": "ai_control-if_0297",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0288"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0289"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0291": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0295",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0292": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0294",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S3",
+                "ai_var_S3"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0293": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0294",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0294": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_operator-and_0295",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0292"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0293"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0295": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0297",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0291"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-and_0294"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0296": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "ai_control-if_0297",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0297": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0290",
+          "parent": "ai_control-if_0311",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0295"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0296"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0298": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0300",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnStage",
+                "ai_var_turnStage"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0299": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_operator-and_0300",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "S2",
+                "ai_var_S2"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-and_0300": {
+          "opcode": "operator_and",
+          "next": null,
+          "parent": "ai_control-if_0311",
+          "inputs": {
+            "OPERAND1": [
+              2,
+              "ai_operator-equals_0298"
+            ],
+            "OPERAND2": [
+              2,
+              "ai_operator-equals_0299"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0301": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0302",
+          "parent": "ai_control-if_0311",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnMode",
+              "ai_var_turnMode"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0302": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0303",
+          "parent": "ai_data-setvariableto_0301",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnStage",
+              "ai_var_turnStage"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0303": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0304",
+          "parent": "ai_data-setvariableto_0302",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "turnClearCount",
+              "ai_var_turnClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0304": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0305",
+          "parent": "ai_data-setvariableto_0303",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionLock",
+              "ai_var_junctionLock"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0305": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0306",
+          "parent": "ai_data-setvariableto_0304",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "junctionClearCount",
+              "ai_var_junctionClearCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0306": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0307",
+          "parent": "ai_data-setvariableto_0305",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "leftHitCount",
+              "ai_var_leftHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0307": {
+          "opcode": "data_setvariableto",
+          "next": "ai_data-setvariableto_0308",
+          "parent": "ai_data-setvariableto_0306",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "rightHitCount",
+              "ai_var_rightHitCount"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_data-setvariableto_0308": {
+          "opcode": "data_setvariableto",
+          "next": "ai_procedures-call_0309",
+          "parent": "ai_data-setvariableto_0307",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "state",
+              "ai_var_state"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0309": {
+          "opcode": "procedures_call",
+          "next": "ai_control-wait_0310",
+          "parent": "ai_data-setvariableto_0308",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "直行",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-wait_0310": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "ai_procedures-call_0309",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.15"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0311": {
+          "opcode": "control_if",
+          "next": "ai_control-if_0297",
+          "parent": "ai_control-if_0285",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-and_0300"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0301"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0312": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0314",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnMode",
+                "ai_var_turnMode"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_procedures-call_0313": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "ai_control-if_0314",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "右原地旋转",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        "ai_control-if_0314": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "ai_control-if_0290",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0312"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_procedures-call_0313"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_operator-equals_0315": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "ai_control-if_0316",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "turnMode",
+                "ai_var_turnMode"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-if_0316": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "ai_control-if_0270",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "ai_operator-equals_0315"
+            ],
+            "SUBSTACK": [
+              2,
+              "ai_control-if_0278"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ai_control-forever_0317": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "ai_data-setvariableto_0096",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "ai_data-setvariableto_0100"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {
+        "ai_note": {
+          "blockId": null,
+          "x": 40,
+          "y": -180,
+          "width": 520,
+          "height": 180,
+          "minimized": false,
+          "text": "AI试验：四路红外循迹\\nS1/S2/S3/S4 使用 AD34/AD35/AD32/AD33，默认阈值 2000。\\n规则：内侧双红外居中前进；偏左/偏右减速纠偏；左路口左转；右路口和十字路口右转。\\n硬件方向：本车前进需要四轮反转，生成器已按此修正。\\n结构：主循环直接读红外并判断，动作使用自制积木；turnMode=0 才允许四红外全白停车。进入路口后 turnMode 保持转弯状态，直到 S2/S3 按方向顺序重新入轨。转弯结束后 junctionLock 会暂时屏蔽 S1/S4，直到两侧红外连续回白。"
+        }
+      },
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "71ae2bbba7068c05cb8a04c0234b7a6e",
+          "name": "造型1",
+          "bitmapResolution": 1,
+          "md5ext": "71ae2bbba7068c05cb8a04c0234b7a6e.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 40,
+          "rotationCenterY": 44
+        },
+        {
+          "assetId": "9a42a38fa033f0469344c965472aa1f3",
+          "name": "造型2",
+          "bitmapResolution": 1,
+          "md5ext": "9a42a38fa033f0469344c965472aa1f3.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 62,
+          "rotationCenterY": 44
+        }
+      ],
+      "sounds": [
+        {
+          "assetId": "83c36d806dc92327b9e7049a565c6bff",
+          "name": "喵",
+          "dataFormat": "wav",
+          "format": "",
+          "rate": 48000,
+          "sampleCount": 40681,
+          "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+        }
+      ],
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [
+    {
+      "id": "akp{GXkF8A5]#S@:hbE,",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "s1"
+      },
+      "spriteName": null,
+      "value": 0,
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 5,
+      "visible": true,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    }
+  ],
+  "extensions": [
+    "IoTb"
+  ],
+  "isCodeMode": true,
+  "peripheral": {
+    "tabVisible": false,
+    "id": "IoTb",
+    "blocksXML": null
+  },
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.2.0-prerelease.20200402182733",
+    "agent": "AI generated four IR line tracker"
+  }
+}

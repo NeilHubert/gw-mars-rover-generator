@@ -1,0 +1,2546 @@
+{
+  "source": "C:\\Program Files (x86)\\codeful-desktop\\resources\\app.asar",
+  "focus": "IoTb / 物联板 only.",
+  "extensions": [
+    {
+      "className": "IoTbBlock",
+      "extensionId": "IoTb",
+      "extensionName": "物联板",
+      "blocks": [
+        {
+          "category": "",
+          "opcode": "printText",
+          "text": "打印输出 [TEXT]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "TEXT": {
+              "type": "STRING",
+              "menu": "",
+              "default": "这是物联板"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_printText"
+        },
+        {
+          "category": "数字/模拟",
+          "opcode": "setDigitalOutput",
+          "text": "设置 [DIGITAL_OUTPUT_PIN] 数字输出 [LEVEL]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "STRING",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": ""
+            },
+            "LEVEL": {
+              "type": "STRING",
+              "menu": "LEVEL_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setDigitalOutput"
+        },
+        {
+          "category": "数字/模拟",
+          "opcode": "loadDigitalOutput",
+          "text": "读取 [DIGITAL_INPUT_PIN] 数字量",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DIGITAL_INPUT_PIN": {
+              "type": "STRING",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadDigitalOutput"
+        },
+        {
+          "category": "数字/模拟",
+          "opcode": "setAnalogOutput",
+          "text": "设置 [ANALOG_OUTPUT_PIN] 的模拟输出 [NUM]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ANALOG_OUTPUT_PIN": {
+              "type": "STRING",
+              "menu": "ANALOG_OUTPUT_PIN_MENU",
+              "default": ""
+            },
+            "NUM": {
+              "type": "UINT10_NUMBER",
+              "menu": "",
+              "default": "0"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setAnalogOutput"
+        },
+        {
+          "category": "数字/模拟",
+          "opcode": "loadAnalogOutput",
+          "text": "读取管脚 [ANALOG_INPUT_PIN] 的模拟量",
+          "blockType": "REPORTER",
+          "arguments": {
+            "ANALOG_INPUT_PIN": {
+              "type": "STRING",
+              "menu": "ANALOG_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadAnalogOutput"
+        },
+        {
+          "category": "I2C",
+          "opcode": "initI2C",
+          "text": "I2C初始化[I2C]sda[SDA]scl[SCL]频率[FREQUENCY]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "I2C": {
+              "type": "STRING",
+              "menu": "",
+              "default": "i2c"
+            },
+            "SDA": {
+              "type": "STRING",
+              "menu": "",
+              "default": "21"
+            },
+            "SCL": {
+              "type": "STRING",
+              "menu": "",
+              "default": "22"
+            },
+            "FREQUENCY": {
+              "type": "STRING",
+              "menu": "",
+              "default": "2000"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initI2C"
+        },
+        {
+          "category": "I2C",
+          "opcode": "I2CWriteNumbers",
+          "text": "I2C[I2C]写入数字地址[ADRESS]值[VALUE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "I2C": {
+              "type": "STRING",
+              "menu": "",
+              "default": "i2c"
+            },
+            "ADRESS": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0"
+            },
+            "VALUE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_I2CWriteNumbers"
+        },
+        {
+          "category": "I2C",
+          "opcode": "I2CLoadNumbers",
+          "text": "I2C[I2C]读取数字地址[ADRESS]字节[VALUE]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "I2C": {
+              "type": "STRING",
+              "menu": "",
+              "default": "i2c"
+            },
+            "ADRESS": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0"
+            },
+            "VALUE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_I2CLoadNumbers"
+        },
+        {
+          "category": "I2C",
+          "opcode": "I2CSearchDevices",
+          "text": "I2C[I2C]搜素I2C总线上的设备",
+          "blockType": "REPORTER",
+          "arguments": {
+            "I2C": {
+              "type": "STRING",
+              "menu": "",
+              "default": "i2c"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_I2CSearchDevices"
+        },
+        {
+          "category": "I2C",
+          "opcode": "I2CLoad",
+          "text": "I2C[I2C]读取",
+          "blockType": "REPORTER",
+          "arguments": {
+            "I2C": {
+              "type": "STRING",
+              "menu": "",
+              "default": "i2c"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_I2CLoad"
+        },
+        {
+          "category": "I2C",
+          "opcode": "I2CLoadSuccess",
+          "text": "I2C[I2C]读取成功",
+          "blockType": "BOOLEAN",
+          "arguments": {
+            "I2C": {
+              "type": "STRING",
+              "menu": "",
+              "default": "i2c"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_I2CLoadSuccess"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "initOLED",
+          "text": "初始化OLED屏幕",
+          "blockType": "COMMAND",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initOLED"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setScreenShowType",
+          "text": "OLED显示[SHOW_TYPE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "SHOW_TYPE": {
+              "type": "STRING",
+              "menu": "OLED_SHOW_TYPE_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setScreenShowType"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setScreenDrawDot",
+          "text": "OLED 描点  X:[COORDINATE_X] Y:[COORDINATE_Y]为[LUMINANCE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "COORDINATE_X": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_Y": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "LUMINANCE": {
+              "type": "STRING",
+              "menu": "OLED_LUMINANCE_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setScreenDrawDot"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setScreenDrawLine",
+          "text": "OLED[ACTION]直线从点 X1:[COORDINATE_X1] Y1:[COORDINATE_Y1] 到点X2:[COORDINATE_X2] Y2:[COORDINATE_Y2]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ACTION": {
+              "type": "STRING",
+              "menu": "OLED_ACTION_MENU",
+              "default": ""
+            },
+            "COORDINATE_X1": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_Y1": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_X2": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "50"
+            },
+            "COORDINATE_Y2": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "50"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setScreenDrawLine"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setScreenDrawDirectionLine",
+          "text": "OLED [ACTION] [DIRECTION] 直线 点 X:[COORDINATE_X] Y:[COORDINATE_Y] 长度:[LENGTH]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ACTION": {
+              "type": "STRING",
+              "menu": "OLED_ACTION_MENU",
+              "default": ""
+            },
+            "DIRECTION": {
+              "type": "STRING",
+              "menu": "OLED_DIRECTION_MENU",
+              "default": ""
+            },
+            "COORDINATE_X": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_Y": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "LENGTH": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "30"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setScreenDrawDirectionLine"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setScreenDrawRectangle",
+          "text": "OLED[ACTION][TYPE]矩形 点X:[COORDINATE_X] Y:[COORDINATE_Y] 宽:[WIDTH] 高:[HEIGHT]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ACTION": {
+              "type": "STRING",
+              "menu": "OLED_ACTION_MENU",
+              "default": ""
+            },
+            "TYPE": {
+              "type": "STRING",
+              "menu": "OLED_RECTANGLE_MENU",
+              "default": ""
+            },
+            "COORDINATE_X": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "50"
+            },
+            "COORDINATE_Y": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "WIDTH": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "20"
+            },
+            "HEIGHT": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "20"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setScreenDrawRectangle"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setScreenDrawCircular",
+          "text": "OLED[ACTION][TYPE]圆形 点X:[COORDINATE_X] Y:[COORDINATE_Y] 半径:[RADIUD]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ACTION": {
+              "type": "STRING",
+              "menu": "OLED_ACTION_MENU",
+              "default": ""
+            },
+            "TYPE": {
+              "type": "STRING",
+              "menu": "OLED_CIRCULAR_MENU",
+              "default": ""
+            },
+            "COORDINATE_X": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "50"
+            },
+            "COORDINATE_Y": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "RADIUD": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "20"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setScreenDrawCircular"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setScreenDrawTriangle",
+          "text": "OLED[ACTION][TYPE]三角形 点1X1:[COORDINATE_X1] Y1:[COORDINATE_Y1] 点2X2:[COORDINATE_X2] Y2:[COORDINATE_Y2] 点3X3:[COORDINATE_X3] Y3:[COORDINATE_Y3]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ACTION": {
+              "type": "STRING",
+              "menu": "OLED_ACTION_MENU",
+              "default": ""
+            },
+            "TYPE": {
+              "type": "STRING",
+              "menu": "OLED_TRIANGLE_MENU",
+              "default": ""
+            },
+            "COORDINATE_X1": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_Y1": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_X2": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "50"
+            },
+            "COORDINATE_Y2": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "50"
+            },
+            "COORDINATE_X3": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "60"
+            },
+            "COORDINATE_Y3": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "30"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setScreenDrawTriangle"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setOLEDShowText",
+          "text": "OLED：字符串  X:[COORDINATE_X]  Y:[COORDINATE_Y] 字符串:[TEXT]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "COORDINATE_X": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_Y": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "TEXT": {
+              "type": "STRING",
+              "menu": "",
+              "default": "3000lab"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setOLEDShowText"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setOLEDShowRows",
+          "text": "OLED 第[ROW]行显示 [TEXT]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ROW": {
+              "type": "NUMBER",
+              "menu": "OLED_ROW_MENU",
+              "default": ""
+            },
+            "TEXT": {
+              "type": "STRING",
+              "menu": "",
+              "default": "3000lab"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setOLEDShowRows"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setOLEDClearRows",
+          "text": "OLED 清除第[ROW]行",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ROW": {
+              "type": "NUMBER",
+              "menu": "OLED_ROW_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setOLEDClearRows"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "setOLEDScreenShow",
+          "text": "OLED：显示到屏幕",
+          "blockType": "COMMAND",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setOLEDScreenShow"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "clearOLED",
+          "text": "OLED：清空屏幕",
+          "blockType": "COMMAND",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_clearOLED"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "createOLEDModel",
+          "text": "创建OLED模型: [VARIABLE] 宽:[WIDTH] 高:[HEIGHT] 模型:[MODEL]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "testdemo"
+            },
+            "WIDTH": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "16"
+            },
+            "HEIGHT": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "16"
+            },
+            "MODEL": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0x00,0x00,0x0E,0xFC,0xEA,0x08,0xAA,0x08,0xAA,0xE8,0xAA,0xA8,0xAC,0xA8,0xAA,0xA8,0xAA,0xA8,0xAA,0xA8,0xEA,0xE8,0xAA,0xA8,0x0C,0x08,0x08,0x08,0x08,0x28,0x08,0x10,"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_createOLEDModel"
+        },
+        {
+          "category": "OLED屏幕",
+          "opcode": "loadOLEDModel",
+          "text": "OLED加载模型: [VARIABLE] 位置: X:[COORDINATE_X] Y:[COORDINATE_Y]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "testdemo"
+            },
+            "COORDINATE_X": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            },
+            "COORDINATE_Y": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadOLEDModel"
+        },
+        {
+          "category": "PWM",
+          "opcode": "initPWMAnalogOutput",
+          "text": "初始化管脚[PWM_PIN]PWM模拟输出",
+          "blockType": "COMMAND",
+          "arguments": {
+            "PWM_PIN": {
+              "type": "NUMBER",
+              "menu": "PWM_ANALOG_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initPWMAnalogOutput"
+        },
+        {
+          "category": "PWM",
+          "opcode": "setPWMAnalogOutputData",
+          "text": "设置管脚[PWM_PIN]PWM模拟输出数值[NUM]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "PWM_PIN": {
+              "type": "NUMBER",
+              "menu": "PWM_ANALOG_PIN_MENU",
+              "default": ""
+            },
+            "NUM": {
+              "type": "OTO4095_NUMBER",
+              "menu": "",
+              "default": "0"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setPWMAnalogOutputData"
+        },
+        {
+          "category": "PWM",
+          "opcode": "setPWMAnalogOutputFrequency",
+          "text": "设置管脚[PWM_PIN]PWM模拟输出频率[FREQUENCY]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "PWM_PIN": {
+              "type": "NUMBER",
+              "menu": "PWM_ANALOG_PIN_MENU",
+              "default": ""
+            },
+            "FREQUENCY": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "2000"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setPWMAnalogOutputFrequency"
+        },
+        {
+          "category": "执行器",
+          "opcode": "setServoAngle",
+          "text": "设置舵机管脚 [DIGITAL_OUTPUT_PIN] 角度(0~180) [ANGLE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": ""
+            },
+            "ANGLE": {
+              "type": "H",
+              "menu": "",
+              "default": "90"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setServoAngle"
+        },
+        {
+          "category": "执行器",
+          "opcode": "setLEDLight",
+          "text": "设置LED灯 管脚[DIGITAL_OUTPUT_PIN] [SWITCH]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": ""
+            },
+            "SWITCH": {
+              "type": "NUMBER",
+              "menu": "SWITCH_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setLEDLight"
+        },
+        {
+          "category": "执行器",
+          "opcode": "setBuzzer",
+          "text": "播放管脚[DIGITAL_OUTPUT_PIN]蜂鸣器的频率为[FREQ]值 时间为[TIME]秒",
+          "blockType": "COMMAND",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": ""
+            },
+            "FREQ": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1000"
+            },
+            "TIME": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "3"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setBuzzer"
+        },
+        {
+          "category": "执行器",
+          "opcode": "setFanMoudle",
+          "text": "设置管脚[PWM_ANALOG_PIN]风扇频率[FREQ]转速[DUTY]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "PWM_ANALOG_PIN": {
+              "type": "NUMBER",
+              "menu": "PWM_ANALOG_PIN_MENU",
+              "default": ""
+            },
+            "FREQ": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "2000"
+            },
+            "DUTY": {
+              "type": "UINT10_NUMBER",
+              "menu": "",
+              "default": "0"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setFanMoudle"
+        },
+        {
+          "category": "执行器",
+          "opcode": "setRelayLevel",
+          "text": "设置管脚[DIGITAL_OUTPUT_PIN]继电器[SWITCH]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": ""
+            },
+            "SWITCH": {
+              "type": "NUMBER",
+              "menu": "SWITCH_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setRelayLevel"
+        },
+        {
+          "category": "执行器",
+          "opcode": "setMotorSpeed",
+          "text": "设置电机[MOTOR] 转向[DIRECTION] 速度[SPEED]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "MOTOR": {
+              "type": "STRING",
+              "menu": "MOTOR_MENU",
+              "default": ""
+            },
+            "DIRECTION": {
+              "type": "NUMBER",
+              "menu": "DIRECTION_MENU",
+              "default": ""
+            },
+            "SPEED": {
+              "type": "UINT10_NUMBER",
+              "menu": "",
+              "default": "500"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setMotorSpeed"
+        },
+        {
+          "category": "执行器",
+          "opcode": "displaySymbol",
+          "text": "设置管脚SCL[SCL_PIN] SDA[SDA_PIN] 8*8点阵显示 [MATRIX]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "SCL_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "22"
+            },
+            "SDA_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "21"
+            },
+            "MATRIX": {
+              "type": "MATRIX_CUSTOM",
+              "menu": "",
+              "default": "0000000001100110111111111111111111111111011111100011110000011000"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_displaySymbol"
+        },
+        {
+          "category": "传感器",
+          "opcode": "readInfraredTempValue",
+          "text": "读取管脚SCL[SCL_PIN] SDA[SDA_PIN]红外测温的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "SCL_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "17"
+            },
+            "SDA_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "16"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readInfraredTempValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "readInfraredTempValue1",
+          "text": "读取管脚SCL[SCL_PIN] SDA[SDA_PIN]v30417红外测温的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "SCL_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "22"
+            },
+            "SDA_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "21"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readInfraredTempValue1"
+        },
+        {
+          "category": "传感器",
+          "opcode": "readHeartRateValue",
+          "text": "读取管脚SCL[SCL_PIN] SDA[SDA_PIN]心率的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "SCL_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "22"
+            },
+            "SDA_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "21"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readHeartRateValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "readGestureValue",
+          "text": "读取管脚SCL[SCL_PIN] SDA[SDA_PIN]手势识别的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "SCL_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "22"
+            },
+            "SDA_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "21"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readGestureValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "readSPLSensorValue",
+          "text": "读取管脚SCL[SCL_PIN] SDA[SDA_PIN] [SPL_TYPE]传感器的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "SCL_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "22"
+            },
+            "SDA_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "21"
+            },
+            "SPL_TYPE": {
+              "type": "STRING",
+              "menu": "SPL_TYPE_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readSPLSensorValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "ADCgetLM35temp",
+          "text": "LM35温度传感器 管脚：[DIGITAL_OUTPUT_PIN]获取温度",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "ANALOG_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_ADCgetLM35temp"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadTemperatureHumiditySensorValue",
+          "text": "读取管脚[DIGITAL_OUTPUT_PIN]温湿度传感器的[DHT]值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "RFID_PIN_MENU",
+              "default": ""
+            },
+            "DHT": {
+              "type": "NUMBER",
+              "menu": "DHT_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadTemperatureHumiditySensorValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadInfraredSensorValue",
+          "text": "读取管脚[DIGITAL_INPUT_PIN]红外传感器的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DIGITAL_INPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadInfraredSensorValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadSoundSensorValue",
+          "text": "读取管脚[ANALOG_INPUT_PIN]声音传感器的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "ANALOG_INPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "ANALOG_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadSoundSensorValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadLightSensorValue",
+          "text": "读取管脚[ANALOG_INPUT_PIN]光线传感器的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "ANALOG_INPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "ANALOG_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadLightSensorValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadVibrationSensor",
+          "text": "读取管脚[DIGITAL_INPUT_PIN]震动传感器的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DIGITAL_INPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadVibrationSensor"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadSoilMoistureSensorValue",
+          "text": "读取管脚[ANALOG_INPUT_PIN]土壤湿度传感器的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "ANALOG_INPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "ANALOG_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadSoilMoistureSensorValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadUltrasonicSensor",
+          "text": "读取超声波测距(cm) Trig管脚[DIGITAL_OUTPUT_PIN] Echo管脚[DIGITAL_INPUT_PIN]的值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DIGITAL_OUTPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": ""
+            },
+            "DIGITAL_INPUT_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadUltrasonicSensor"
+        },
+        {
+          "category": "传感器",
+          "opcode": "initThreeAxis",
+          "text": "三轴传感器MSA301[VARIABLE]初始化 SDA [SDA] SCL [SCL]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "msa301"
+            },
+            "SDA": {
+              "type": "STRING",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": "23"
+            },
+            "SCL": {
+              "type": "STRING",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": "22"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initThreeAxis"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadThreeAxisValue",
+          "text": "读取三轴传感器MSA301[VARIABLE] [THREEAXIS]值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "msa301"
+            },
+            "THREEAXIS": {
+              "type": "STRING",
+              "menu": "THREEAXIS_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadThreeAxisValue"
+        },
+        {
+          "category": "传感器",
+          "opcode": "initThreeAxisMSA311",
+          "text": "三轴传感器MSA311[VARIABLE]初始化 SDA [SDA] SCL [SCL]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "msa311"
+            },
+            "SDA": {
+              "type": "STRING",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": "21"
+            },
+            "SCL": {
+              "type": "STRING",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": "22"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initThreeAxisMSA311"
+        },
+        {
+          "category": "传感器",
+          "opcode": "loadThreeAxisValueMSA311",
+          "text": "读取三轴传感器MSA311[VARIABLE] [THREEAXIS]值",
+          "blockType": "REPORTER",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "msa311"
+            },
+            "THREEAXIS": {
+              "type": "STRING",
+              "menu": "THREEAXIS_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_loadThreeAxisValueMSA311"
+        },
+        {
+          "category": "传感器",
+          "opcode": "readColorValue1",
+          "text": "读取 SDA [SDA] SCL [SCL]颜色识别的值",
+          "blockType": "NOREPORTER",
+          "arguments": {
+            "SDA": {
+              "type": "STRING",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": "21"
+            },
+            "SCL": {
+              "type": "STRING",
+              "menu": "DIGITAL_OUTPUT_PIN_MENU",
+              "default": "22"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readColorValue1"
+        },
+        {
+          "category": "传感器",
+          "opcode": "readRFID",
+          "text": "当读卡区SCK[CLOCK]SDA[SLAVE_SELECT]MISO[MISO]MOSI[MOSI]MFRC522_RST[MFRC522_RST]读取到RFID卡时",
+          "blockType": "CONDITIONAL",
+          "arguments": {
+            "CLOCK": {
+              "type": "STRING",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "18"
+            },
+            "SLAVE_SELECT": {
+              "type": "STRING",
+              "menu": "RFID_PIN_MENU",
+              "default": "16"
+            },
+            "MISO": {
+              "type": "STRING",
+              "menu": "RFID_PIN_MENU",
+              "default": "5"
+            },
+            "MOSI": {
+              "type": "STRING",
+              "menu": "RFID_PIN_MENU",
+              "default": "17"
+            },
+            "MFRC522_RST": {
+              "type": "STRING",
+              "menu": "RFID_PIN_MENU",
+              "default": "4"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readRFID"
+        },
+        {
+          "category": "传感器",
+          "opcode": "getRFIDCardId",
+          "text": "读取到的RFID卡号",
+          "blockType": "NOREPORTER",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_getRFIDCardId"
+        },
+        {
+          "category": "定位模块",
+          "opcode": "initGPS",
+          "text": "初始化定位模块RX[RX]TX[TX]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "RX": {
+              "type": "STRING",
+              "menu": "UART_PIN_MENU",
+              "default": ""
+            },
+            "TX": {
+              "type": "STRING",
+              "menu": "UART_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initGPS"
+        },
+        {
+          "category": "定位模块",
+          "opcode": "GPSreadData",
+          "text": "当定位模块获取到数据",
+          "blockType": "CONDITIONAL",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_GPSreadData"
+        },
+        {
+          "category": "定位模块",
+          "opcode": "GPSAnalysisData",
+          "text": "当定位模块解析数据成功",
+          "blockType": "CONDITIONAL",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_GPSAnalysisData"
+        },
+        {
+          "category": "定位模块",
+          "opcode": "GPSGetData",
+          "text": "定位模块获取数据[VARIABLE]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "GPS_DATA_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_GPSGetData"
+        },
+        {
+          "category": "RGB",
+          "opcode": "neopixelInitRGBlight",
+          "text": "RGB初始化 [RGB] 管脚 [RGB_PIN] 灯数 [NUM]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "RGB": {
+              "type": "STRING",
+              "menu": "",
+              "default": "rgb"
+            },
+            "RGB_PIN": {
+              "type": "STRING",
+              "menu": "RFID_PIN_MENU",
+              "default": ""
+            },
+            "NUM": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "2"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_neopixelInitRGBlight"
+        },
+        {
+          "category": "RGB",
+          "opcode": "neopixelsetRGBlight",
+          "text": "RGB灯 [RGB] 灯号 [NUM] 颜色[COLOR]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "RGB": {
+              "type": "STRING",
+              "menu": "",
+              "default": "rgb"
+            },
+            "NUM": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "0"
+            },
+            "COLOR": {
+              "type": "COLOR",
+              "menu": "",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_neopixelsetRGBlight"
+        },
+        {
+          "category": "RGB",
+          "opcode": "rgbColor",
+          "text": "红[RED]绿[GREEN]蓝[BLUE]",
+          "blockType": "NOREPORTER",
+          "arguments": {
+            "RED": {
+              "type": "UINT8_NUMBER",
+              "menu": "",
+              "default": "255"
+            },
+            "GREEN": {
+              "type": "UINT8_NUMBER",
+              "menu": "",
+              "default": "255"
+            },
+            "BLUE": {
+              "type": "UINT8_NUMBER",
+              "menu": "",
+              "default": "255"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_rgbColor"
+        },
+        {
+          "category": "RGB",
+          "opcode": "neopixelTakeRGBlight",
+          "text": "RGB [RGB] 灯生效",
+          "blockType": "COMMAND",
+          "arguments": {
+            "RGB": {
+              "type": "STRING",
+              "menu": "",
+              "default": "rgb"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_neopixelTakeRGBlight"
+        },
+        {
+          "category": "MP3",
+          "opcode": "initMP3",
+          "text": "初始化MP3通信RX[RX]TX[TX]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "RX": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "16"
+            },
+            "TX": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "17"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initMP3"
+        },
+        {
+          "category": "MP3",
+          "opcode": "MP3MusicOperate",
+          "text": "MP3 [MP3_OPERATE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "MP3_OPERATE": {
+              "type": "STRING",
+              "menu": "MP3_OPERATE_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_MP3MusicOperate"
+        },
+        {
+          "category": "MP3",
+          "opcode": "MP3PlayNum",
+          "text": "MP3 播放曲目 [NUM]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "NUM": {
+              "type": "UINT8_NUMBER",
+              "menu": "",
+              "default": "1"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_MP3PlayNum"
+        },
+        {
+          "category": "数码管",
+          "opcode": "setDigitalTubeState",
+          "text": "初始化四位数码管 SDA管脚[SDA] SCL管脚[SCL] 状态[DIGITAL_TUBE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "SDA": {
+              "type": "NUMBER",
+              "menu": "RFID_PIN_MENU",
+              "default": ""
+            },
+            "SCL": {
+              "type": "NUMBER",
+              "menu": "RFID_PIN_MENU",
+              "default": ""
+            },
+            "DIGITAL_TUBE": {
+              "type": "STRING",
+              "menu": "DIGITAL_TUBE_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setDigitalTubeState"
+        },
+        {
+          "category": "数码管",
+          "opcode": "setDigitalTubeShowNum",
+          "text": "四位数码管显示数字[NUM]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "NUM": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1234"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setDigitalTubeShowNum"
+        },
+        {
+          "category": "数码管",
+          "opcode": "setDigitalTubeShowDot",
+          "text": "四位数码管第[NUM]个小数点[SWITCH]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "NUM": {
+              "type": "NUMBER",
+              "menu": "TUBE_DOT_NUM_MENU",
+              "default": ""
+            },
+            "SWITCH": {
+              "type": "NUMBER",
+              "menu": "TUBE_DOT_SWITCH_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setDigitalTubeShowDot"
+        },
+        {
+          "category": "语音控制",
+          "opcode": "initUart",
+          "text": "初始化串口：RX[RX_Pin] TX[TX_Pin]波特率:[BAUDRATE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "RX_Pin": {
+              "type": "STRING",
+              "menu": "UART_PIN_MENU",
+              "default": ""
+            },
+            "TX_Pin": {
+              "type": "NUMBER",
+              "menu": "UART_PIN_MENU",
+              "default": ""
+            },
+            "BAUDRATE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "9600"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initUart"
+        },
+        {
+          "category": "语音控制",
+          "opcode": "whileUartAny",
+          "text": "当串口读到数据时",
+          "blockType": "BOOLEAN",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_whileUartAny"
+        },
+        {
+          "category": "语音控制",
+          "opcode": "uartReadline",
+          "text": "串口读取当前一行数据赋值给[VARIABLE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "bin_data"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_uartReadline"
+        },
+        {
+          "category": "语音控制",
+          "opcode": "uartReadAll",
+          "text": "串口读取所有数据赋值给[VARIABLE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "bin_data"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_uartReadAll"
+        },
+        {
+          "category": "语音控制",
+          "opcode": "speechRecognition",
+          "text": "当串口指令[CMD]为[Speech_Recognition]时",
+          "blockType": "CONDITIONAL",
+          "arguments": {
+            "Speech_Recognition": {
+              "type": "STRING",
+              "menu": "Speech_Recognition_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_speechRecognition"
+        },
+        {
+          "category": "语音控制",
+          "opcode": "newSpeechRecognition",
+          "text": "(新)当串口指令[CMD]为[Speech_Recognition]时",
+          "blockType": "CONDITIONAL",
+          "arguments": {
+            "Speech_Recognition": {
+              "type": "STRING",
+              "menu": "new_Speech_Recognition_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_newSpeechRecognition"
+        },
+        {
+          "category": "语音控制",
+          "opcode": "uartWrite",
+          "text": "串口写入数据[BYTES]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "BYTES": {
+              "type": "STRING",
+              "menu": "",
+              "default": "''"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_uartWrite"
+        },
+        {
+          "category": "modbus",
+          "opcode": "parsingMessages",
+          "text": "将串口数据[VARIABLE]解析出地址[ADDRESS]和数据[DATA]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "bin_data"
+            },
+            "ADDRESS": {
+              "type": "STRING",
+              "menu": "",
+              "default": "address"
+            },
+            "DATA": {
+              "type": "STRING",
+              "menu": "",
+              "default": "data"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_parsingMessages"
+        },
+        {
+          "category": "modbus",
+          "opcode": "parsingAllMessages",
+          "text": "解析串口数据[DATA](设备地址，寄存器地址，数据长度，数据)",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DATA": {
+              "type": "STRING",
+              "menu": "",
+              "default": "bin_data"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_parsingAllMessages"
+        },
+        {
+          "category": "modbus",
+          "opcode": "readSensor",
+          "text": "读取传感器 设备地址：[DEV_ADDRESS] 寄存器地址：[REGISTER] 数据长度：[LENGTH]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "DEV_ADDRESS": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0x01"
+            },
+            "REGISTER": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0x01"
+            },
+            "LENGTH": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0x01"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readSensor"
+        },
+        {
+          "category": "MQTT",
+          "opcode": "initMqttServer",
+          "text": "初始化mqtt客户端 [WIFI_NAME] [WIFI_PASSWORD] [DEVICE_ID] [NAME]",
+          "blockType": "CONDITIONAL",
+          "arguments": {
+            "WIFI_NAME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "wifi名称"
+            },
+            "WIFI_PASSWORD": {
+              "type": "STRING",
+              "menu": "",
+              "default": "wifi密码"
+            },
+            "DEVICE_ID": {
+              "type": "STRING",
+              "menu": "",
+              "default": "设备号"
+            },
+            "NAME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "message"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initMqttServer"
+        },
+        {
+          "category": "MQTT",
+          "opcode": "addMqttTheme",
+          "text": "当mqtt接收到主题：[NAME] 消息：[MSG]方法名：[FUNCTION]",
+          "blockType": "CONDITIONAL",
+          "arguments": {
+            "NAME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "\"topic\""
+            },
+            "FUNCTION": {
+              "type": "STRING",
+              "menu": "",
+              "default": "getmqttdata"
+            },
+            "MSG": {
+              "type": "STRING",
+              "menu": "",
+              "default": "msg"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_addMqttTheme"
+        },
+        {
+          "category": "MQTT",
+          "opcode": "MqttIsConnect",
+          "text": "mqtt是否连接？",
+          "blockType": "REPORTER",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_MqttIsConnect"
+        },
+        {
+          "category": "MQTT",
+          "opcode": "MqttSendMessage",
+          "text": "mqtt发送默认主题消息：name:[MSG_NAME] value:[MESSAGE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "MESSAGE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "\"100\""
+            },
+            "MSG_NAME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "\"name\""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_MqttSendMessage"
+        },
+        {
+          "category": "MQTT",
+          "opcode": "MqttSendMessageStr",
+          "text": "mqtt发送消息：[MESSAGE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "MESSAGE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "\"{'name':'data'}\""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_MqttSendMessageStr"
+        },
+        {
+          "category": "MQTT",
+          "opcode": "MqttSendCustomMessage",
+          "text": "mqtt自定义发送主题和消息：主题 [MSG_NAME] 消息[MESSAGE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "MESSAGE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "\"msg\""
+            },
+            "MSG_NAME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "\"topic\""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_MqttSendCustomMessage"
+        },
+        {
+          "category": "无线广播",
+          "opcode": "openRadio",
+          "text": "开启无线广播 频道[CHANNEL]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "CHANNEL": {
+              "type": "STRING",
+              "menu": "RADIO_CHANNEL_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_openRadio"
+        },
+        {
+          "category": "无线广播",
+          "opcode": "closeRadio",
+          "text": "关闭无线广播",
+          "blockType": "COMMAND",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_closeRadio"
+        },
+        {
+          "category": "无线广播",
+          "opcode": "sendRadioMessage",
+          "text": "发送无线广播 消息[MESSAGE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "MESSAGE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "on"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_sendRadioMessage"
+        },
+        {
+          "category": "无线广播",
+          "opcode": "receiveRadioMessage",
+          "text": "当接收到无线广播消息：[MESSAGE]",
+          "blockType": "CONDITIONAL",
+          "arguments": {
+            "MESSAGE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "on"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_receiveRadioMessage"
+        },
+        {
+          "category": "无线广播",
+          "opcode": "receiveArbitrarilyRadioMessage",
+          "text": "当接收到任意无线广播消息时",
+          "blockType": "CONDITIONAL",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_receiveArbitrarilyRadioMessage"
+        },
+        {
+          "category": "无线广播",
+          "opcode": "receiveRadioOtherMessage",
+          "text": "收到的无线广播消息",
+          "blockType": "NOREPORTER",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_receiveRadioOtherMessage"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "oneClickConnectToWifi",
+          "text": "一键式连接wifi 名称[WIFI_NAME] 密码[WIFI_PASSWORD]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "WIFI_NAME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "name"
+            },
+            "WIFI_PASSWORD": {
+              "type": "STRING",
+              "menu": "",
+              "default": "password"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_oneClickConnectToWifi"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanInit",
+          "text": "初始化网络接口模式为 [WLANIF]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "WLANIF": {
+              "type": "STRING",
+              "menu": "WLAN_IF_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanInit"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanSetActive",
+          "text": "[ACTIVE] 网络接口 ",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ACTIVE": {
+              "type": "STRING",
+              "menu": "WLAN_ACTIVE_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanSetActive"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanGetActive",
+          "text": "获取网络接口激活状态",
+          "blockType": "BOOLEAN",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanGetActive"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanGetUsableWifi",
+          "text": "扫描可用wifi 的 [WLANINFO]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "WLANINFO": {
+              "type": "STRING",
+              "menu": "WLAN_WIFIINFO_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanGetUsableWifi"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanConnectWifi",
+          "text": "连接wifi 名称 [WIFINAME] 密码 [WIFIPASSWORD]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "WIFINAME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "name"
+            },
+            "WIFIPASSWORD": {
+              "type": "STRING",
+              "menu": "",
+              "default": "password"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanConnectWifi"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanWifiGetActive",
+          "text": "获取wifi连接状态",
+          "blockType": "BOOLEAN",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanWifiGetActive"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanWifigetInfo",
+          "text": "获取wifi 的 [WIFIINFO]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "WIFIINFO": {
+              "type": "STRING",
+              "menu": "WIFIINFO_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanWifigetInfo"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanWifigetConfigInfo",
+          "text": "获取wifi 的 [WLANWIFICONFIG]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "WLANWIFICONFIG": {
+              "type": "STRING",
+              "menu": "WLANWIFICONFIG_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanWifigetConfigInfo"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanDisconnectWifi",
+          "text": "断开 wifi 连接",
+          "blockType": "COMMAND",
+          "arguments": {},
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanDisconnectWifi"
+        },
+        {
+          "category": "WIFI",
+          "opcode": "wlanSetConfigt",
+          "text": "设置接入点名称 [ESSID] wifi通道 [CHANNEL]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "ESSID": {
+              "type": "STRING",
+              "menu": "",
+              "default": "127.16.0.8"
+            },
+            "CHANNEL": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_wlanSetConfigt"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketCreat",
+          "text": "创建套接字[SOCK] 类型为 [SOCKTYPE]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "SOCK": {
+              "type": "STRING",
+              "menu": "",
+              "default": "s"
+            },
+            "SOCKTYPE": {
+              "type": "STRING",
+              "menu": "SOCKTYPE_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketCreat"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketBindAddress",
+          "text": "将套接字 [SOCK] 绑定到地址 [ADDRESS] 端口 [PORT]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "SOCK": {
+              "type": "STRING",
+              "menu": "",
+              "default": "s"
+            },
+            "ADDRESS": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0.0.0.0"
+            },
+            "PORT": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "80"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketBindAddress"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketConnectAddress",
+          "text": "将套接字 [SOCK] 连接到地址 [ADDRESS] 端口 [PORT]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "SOCK": {
+              "type": "STRING",
+              "menu": "",
+              "default": "s"
+            },
+            "ADDRESS": {
+              "type": "STRING",
+              "menu": "",
+              "default": "0.0.0.0"
+            },
+            "PORT": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "80"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketConnectAddress"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketListen",
+          "text": "[SOCK] 开始监听传入连接  最大队列数 [NUM]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "SOCK": {
+              "type": "STRING",
+              "menu": "",
+              "default": "s"
+            },
+            "NUM": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "5"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketListen"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketaccept",
+          "text": "[SOCK] 接受连接并返回套接字对象",
+          "blockType": "REPORTER",
+          "arguments": {
+            "SOCK": {
+              "type": "STRING",
+              "menu": "",
+              "default": "s"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketaccept"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketTCPConnRecv",
+          "text": "TCP [CONN] 接受套接字的数据  字节数 [COUNT]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "CONN": {
+              "type": "STRING",
+              "menu": "",
+              "default": "conn"
+            },
+            "COUNT": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1024"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketTCPConnRecv"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketTCPSend",
+          "text": "TCP [CONN] 发送 [DATA]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "CONN": {
+              "type": "STRING",
+              "menu": "",
+              "default": "conn"
+            },
+            "DATA": {
+              "type": "STRING",
+              "menu": "",
+              "default": "response"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketTCPSend"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketUDPConnRecv",
+          "text": "UDP [CONN] 接受套接字的数据  字节数 [COUNT]",
+          "blockType": "REPORTER",
+          "arguments": {
+            "CONN": {
+              "type": "STRING",
+              "menu": "",
+              "default": "conn"
+            },
+            "COUNT": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1024"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketUDPConnRecv"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketTXPSend",
+          "text": "UDP [CONN] 发送 [DATA] 至 地址 [ADDRESS] 端口 [PORT]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "CONN": {
+              "type": "STRING",
+              "menu": "",
+              "default": "conn"
+            },
+            "DATA": {
+              "type": "STRING",
+              "menu": "",
+              "default": "response"
+            },
+            "ADDRESS": {
+              "type": "STRING",
+              "menu": "",
+              "default": "192.168.1.1"
+            },
+            "PORT": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "80"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketTXPSend"
+        },
+        {
+          "category": "TCP/UDP",
+          "opcode": "socketclose",
+          "text": "[CONN] 关闭连接",
+          "blockType": "COMMAND",
+          "arguments": {
+            "CONN": {
+              "type": "STRING",
+              "menu": "",
+              "default": "conn"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_socketclose"
+        },
+        {
+          "category": "红外控制",
+          "opcode": "initInfraredData",
+          "text": "红外接收到数据[VARIABLE] 参数 data,addr",
+          "blockType": "CONDITIONAL",
+          "arguments": {
+            "VARIABLE": {
+              "type": "STRING",
+              "menu": "",
+              "default": "cb"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initInfraredData"
+        },
+        {
+          "category": "红外控制",
+          "opcode": "initInfraredSend",
+          "text": "初始化红外发送 管脚[PIN]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "PIN": {
+              "type": "STRING",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": ""
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initInfraredSend"
+        },
+        {
+          "category": "红外控制",
+          "opcode": "infraredSendBinData",
+          "text": "红外发送二进制数据: [DATA]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "DATA": {
+              "type": "STRING",
+              "menu": "",
+              "default": "00000000111111111010100001010111111111111111111111111111111111"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_infraredSendBinData"
+        },
+        {
+          "category": "红外控制",
+          "opcode": "getInfraredData",
+          "text": "红外接收 管脚[PIN] 执行[FUNCTION]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "PIN": {
+              "type": "STRING",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": ""
+            },
+            "FUNCTION": {
+              "type": "STRING",
+              "menu": "",
+              "default": "cb"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_getInfraredData"
+        },
+        {
+          "category": "时间",
+          "opcode": "initDS3231Time",
+          "text": "DS3231 [TIME]初始化管脚SCL[SCL_PIN] SDA[SDA_PIN]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "TIME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "ds"
+            },
+            "SCL_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "22"
+            },
+            "SDA_PIN": {
+              "type": "NUMBER",
+              "menu": "DIGITAL_INPUT_PIN_MENU",
+              "default": "21"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_initDS3231Time"
+        },
+        {
+          "category": "时间",
+          "opcode": "setDS3231Time",
+          "text": "DS3231 [TIME]设置时间 时[HOUR] 分[MIN] 秒[SECOND]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "TIME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "ds"
+            },
+            "HOUR": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1"
+            },
+            "MIN": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1"
+            },
+            "SECOND": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "10"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setDS3231Time"
+        },
+        {
+          "category": "时间",
+          "opcode": "setDS3231Date",
+          "text": "DS3231 [TIME]设置日期 年[YEAR] 月[MONTH] 日[DAY]",
+          "blockType": "COMMAND",
+          "arguments": {
+            "TIME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "ds"
+            },
+            "YEAR": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "22"
+            },
+            "MONTH": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1"
+            },
+            "DAY": {
+              "type": "NUMBER",
+              "menu": "",
+              "default": "1"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_setDS3231Date"
+        },
+        {
+          "category": "时间",
+          "opcode": "readDS3231Time",
+          "text": "DS3231 [TIME]读取时间",
+          "blockType": "REPORTER",
+          "arguments": {
+            "TIME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "ds"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readDS3231Time"
+        },
+        {
+          "category": "时间",
+          "opcode": "readDS3231Date",
+          "text": "DS3231 [TIME]读取日期",
+          "blockType": "REPORTER",
+          "arguments": {
+            "TIME": {
+              "type": "STRING",
+              "menu": "",
+              "default": "ds"
+            }
+          },
+          "hasPythonGenerator": true,
+          "fullOpcode": "IoTb_readDS3231Date"
+        }
+      ],
+      "pythonGeneratorOpcodes": [
+        "ADCgetLM35temp",
+        "GPSAnalysisData",
+        "GPSGetData",
+        "GPSreadData",
+        "I2CLoad",
+        "I2CLoadNumbers",
+        "I2CLoadSuccess",
+        "I2CSearchDevices",
+        "I2CWriteNumbers",
+        "MP3MusicOperate",
+        "MP3PlayNum",
+        "MqttIsConnect",
+        "MqttSendCustomMessage",
+        "MqttSendMessage",
+        "MqttSendMessageStr",
+        "addMqttTheme",
+        "changeVariableToString",
+        "clearOLED",
+        "closeRadio",
+        "createOLEDModel",
+        "displaySymbol",
+        "getDictionaryValue",
+        "getInfraredData",
+        "getRFIDCardId",
+        "getVariableName",
+        "infraredSendBinData",
+        "initDS3231Time",
+        "initGPS",
+        "initI2C",
+        "initInfraredData",
+        "initInfraredSend",
+        "initMP3",
+        "initMqttServer",
+        "initOLED",
+        "initPWMAnalogOutput",
+        "initThreeAxis",
+        "initThreeAxisMSA311",
+        "initUart",
+        "jsonLoadsValue",
+        "loadAnalogOutput",
+        "loadDigitalOutput",
+        "loadInfraredSensorValue",
+        "loadLightSensorValue",
+        "loadOLEDModel",
+        "loadSoilMoistureSensorValue",
+        "loadSoundSensorValue",
+        "loadTemperatureHumiditySensorValue",
+        "loadThreeAxisValue",
+        "loadThreeAxisValueMSA311",
+        "loadUltrasonicSensor",
+        "loadVibrationSensor",
+        "menu_ANALOG_INPUT_PIN_MENU",
+        "menu_ANALOG_OUTPUT_PIN_MENU",
+        "menu_DATA_LENGTH_MENU",
+        "menu_DHT_MENU",
+        "menu_DIGITAL_INPUT_PIN_MENU",
+        "menu_DIGITAL_OUTPUT_PIN_MENU",
+        "menu_DIGITAL_TUBE_MENU",
+        "menu_DIRECTION_MENU",
+        "menu_GPS_DATA_MENU",
+        "menu_LEVEL_MENU",
+        "menu_MOTOR_MENU",
+        "menu_MOTOR_PORT_ADDRESS_MENU",
+        "menu_MP3_OPERATE_MENU",
+        "menu_OLED_ACTION_MENU",
+        "menu_OLED_CIRCULAR_MENU",
+        "menu_OLED_DIRECTION_MENU",
+        "menu_OLED_LUMINANCE_MENU",
+        "menu_OLED_RECTANGLE_MENU",
+        "menu_OLED_ROW_MENU",
+        "menu_OLED_SHOW_TYPE_MENU",
+        "menu_OLED_TRIANGLE_MENU",
+        "menu_PWM_ANALOG_PIN_MENU",
+        "menu_RADIO_CHANNEL_MENU",
+        "menu_RFID_PIN_MENU",
+        "menu_RGB_PIN_MENU",
+        "menu_SOCKTYPE_MENU",
+        "menu_SPL_TYPE_MENU",
+        "menu_SWITCH_MENU",
+        "menu_Speech_Recognition_MENU",
+        "menu_THREEAXIS_MENU",
+        "menu_THREE_WAY_SWITCH_MENU",
+        "menu_THREE_WAY_SWITCH_STATE_MENU",
+        "menu_TUBE_DOT_NUM_MENU",
+        "menu_TUBE_DOT_SWITCH_MENU",
+        "menu_UART_PIN_MENU",
+        "menu_WIFIINFO_MENU",
+        "menu_WLANWIFICONFIG_MENU",
+        "menu_WLAN_ACTIVE_MENU",
+        "menu_WLAN_IF_MENU",
+        "menu_WLAN_WIFIINFO_MENU",
+        "menu_new_Speech_Recognition_MENU",
+        "neopixelInitRGBlight",
+        "neopixelTakeRGBlight",
+        "neopixelsetRGBlight",
+        "newSpeechRecognition",
+        "oneClickConnectToWifi",
+        "openRadio",
+        "parsingAllMessages",
+        "parsingMessages",
+        "printText",
+        "readColorValue1",
+        "readDS3231Date",
+        "readDS3231Time",
+        "readGestureValue",
+        "readHeartRateValue",
+        "readInfraredTempValue",
+        "readInfraredTempValue1",
+        "readRFID",
+        "readSPLSensorValue",
+        "readSensor",
+        "receiveArbitrarilyRadioMessage",
+        "receiveRadioMessage",
+        "receiveRadioOtherMessage",
+        "rgbColor",
+        "sendRadioMessage",
+        "setAnalogOutput",
+        "setBuzzer",
+        "setDS3231Date",
+        "setDS3231Time",
+        "setDigitalOutput",
+        "setDigitalTubeShowDot",
+        "setDigitalTubeShowNum",
+        "setDigitalTubeState",
+        "setFanMoudle",
+        "setLEDLight",
+        "setMotorSpeed",
+        "setOLEDClearRows",
+        "setOLEDScreenShow",
+        "setOLEDShowRows",
+        "setOLEDShowText",
+        "setPWMAnalogOutputData",
+        "setPWMAnalogOutputFrequency",
+        "setRelayLevel",
+        "setScreenDrawCircular",
+        "setScreenDrawDirectionLine",
+        "setScreenDrawDot",
+        "setScreenDrawLine",
+        "setScreenDrawRectangle",
+        "setScreenDrawTriangle",
+        "setScreenShowType",
+        "setServoAngle",
+        "setThreeWaySwitch",
+        "setVariable",
+        "setVariableGlobal",
+        "socketBindAddress",
+        "socketConnectAddress",
+        "socketCreat",
+        "socketListen",
+        "socketTCPConnRecv",
+        "socketTCPSend",
+        "socketTXPSend",
+        "socketUDPConnRecv",
+        "socketaccept",
+        "socketclose",
+        "speechRecognition",
+        "uartReadAll",
+        "uartReadline",
+        "uartWrite",
+        "whileUartAny",
+        "wlanConnectWifi",
+        "wlanDisconnectWifi",
+        "wlanGetActive",
+        "wlanGetUsableWifi",
+        "wlanInit",
+        "wlanSetActive",
+        "wlanSetConfigt",
+        "wlanWifiGetActive",
+        "wlanWifigetConfigInfo",
+        "wlanWifigetInfo"
+      ]
+    }
+  ]
+}

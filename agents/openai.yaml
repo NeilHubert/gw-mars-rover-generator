@@ -1,0 +1,4 @@
+interface:
+  display_name: "GeWu Mars Rover GW Generator"
+  short_description: "Generate IoTb Mars rover .gw projects"
+  default_prompt: "Use $gw-mars-rover-generator to turn my natural-language Mars rover behavior request into a GeWu .gw project."
